@@ -1,0 +1,6 @@
+CREATE TABLE tasks (
+    id SERIAL PRIMARY KEY,
+    task_name VARCHAR(255) NOT NULL,
+    status VARCHAR(20) DEFAULT 'Created',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
